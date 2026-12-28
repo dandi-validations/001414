@@ -1,0 +1,188 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.9/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/CL_0000127
+  name: astrocyte
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_688
+  name: Cerebral cortex
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Vittani, Marta; Herlo, Rasmus; Wang, Xiaowen; Christensen, Michala Daniela
+  ; Vo, Camilla Trang; Mishima, Tsuneko; Kusk, Peter; Konno, Ayumu; Hirai, Hirokazu;
+  Tsuboi, Takashi; Kitaguchi, Tetsuya; Kjaerby, Celia; Asiminas, Antonis; Sakamoto,
+  Masayuki; Yokoyawa, Tatsushi; Nedergaard, Maiken; Hirase, Hajime (2026) Cerebral
+  Blood Flow is Modulated by Astrocytic cAMP Elevation Independently of IP3R2-Mediated
+  Ca2+ Signaling in Mice (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001414/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/035b05819
+    name: University of Copenhagen
+    schemaKey: Affiliation
+  email: marta.vittani@sund.ku.dk
+  identifier: 0000-0002-5155-5917
+  includeInCitation: true
+  name: Vittani, Marta
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Herlo, Rasmus
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Wang, Xiaowen
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: 'Christensen, Michala Daniela '
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Vo, Camilla Trang
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Mishima, Tsuneko
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Kusk, Peter
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046fm7598
+    name: Gunma University
+    schemaKey: Affiliation
+  email: konnoa@gunma-u.ac.jp
+  identifier: 0000-0001-9382-396X
+  includeInCitation: true
+  name: Konno, Ayumu
+  roleName:
+  - dcite:Researcher
+  - dcite:ContactPerson
+  schemaKey: Person
+- includeInCitation: true
+  name: Hirai, Hirokazu
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Tsuboi, Takashi
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Kitaguchi, Tetsuya
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- identifier: 0000-0003-1106-9217
+  includeInCitation: true
+  name: Kjaerby, Celia
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- identifier: 0000-0002-6492-0960
+  includeInCitation: true
+  name: Asiminas, Antonis
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Sakamoto, Masayuki
+  schemaKey: Person
+- includeInCitation: true
+  name: Yokoyawa, Tatsushi
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- identifier: 0000-0001-6502-6031
+  includeInCitation: true
+  name: Nedergaard, Maiken
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/035b05819
+    name: University of Copenhagen
+    schemaKey: Affiliation
+  email: hirase@sund.ku.dk
+  identifier: 0000-0003-3806-6905
+  includeInCitation: true
+  name: Hirase, Hajime
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- awardNumber: 1U19NS128613-01
+  identifier: https://ror.org/05h1kgg64
+  name: National Institute of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: NNFOC0058058
+  identifier: https://ror.org/04txyc737
+  name: Novo Nordisk Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 0134-00107B
+  identifier: https://ror.org/05svhj534
+  name: Danmarks Frie Forskningsfond
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: https://ror.org/03hz8wd80
+  identifier: https://ror.org/03hz8wd80
+  name: Lundbeck Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2025-04-14T14:45:02.029407+00:00'
+description: Dataset accompanying the paper "Cerebral Blood Flow is Modulated by Astrocytic
+  cAMP Elevation Independently of IP3R2-Mediated Ca2+ Signaling in Mice" by Vittani
+  et al., 2024
+ethicsApproval: []
+id: DANDI:001414/draft
+identifier: DANDI:001414
+keywords:
+- Astrocytes
+- ' Neurovascular coupling'
+- Optogenetic GPCR
+- cAMP elevation
+- Blood flow
+- Cortex
+- Mouse
+- Optical imaging
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001414/versions/draft/assets/
+name: Cerebral Blood Flow is Modulated by Astrocytic cAMP Elevation Independently
+  of IP3R2-Mediated Ca2+ Signaling in Mice
+relatedResource:
+- identifier: doi:10.1073/pnas.2422069122
+  name: Cerebral blood flow is modulated by astrocytic cAMP elevation independently
+    of IP3R2-mediated Ca2+ signaling in mice
+  relation: dcite:IsDescribedBy
+  repository: Proceedings of the National Academy of Sciences
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1073/pnas.2422069122
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.9
+url: https://dandiarchive.org/dandiset/001414/draft
+version: draft
+wasGeneratedBy: []
